@@ -386,3 +386,10 @@
 {"ts":"2026-11-25T16:56:04.213Z","event":"entry_rejected","symbol":"FLNC","reason":"volume_too_low","price":4.25,"volume":4382}
 {"ts":"2026-11-25T20:14:08.274Z","event":"entry_placed","symbol":"LI","quantity":300,"requestedPrice":11.81,"filledPrice":11.81,"entryOrderId":"RQHA9KJH6BNI9L52FN1FLPDG1B","entryClientOrderId":"c0b450a5fe6645f1a42105d142a674d6","stopPrice":11.66,"stopOrderId":null,"stopClientOrderId":"030849b6fb224488a5c849f362d746c6","volume":27956}
 {"ts":"2026-11-25T20:20:27.349Z","event":"exit_filled","symbol":"LI","exitReason":"EOD","entryPrice":11.81,"exitPrice":11.84,"quantity":300,"realizedPnl":8.999999999999808,"holdMinutes":6,"volume":6809}
+{"ts":"2026-11-30T14:31:06.692Z","event":"entry_rejected","symbol":"INTR","reason":"spread_too_wide","price":4.848,"spread":0.04}
+{"ts":"2026-11-30T14:32:03.166Z","event":"entry_rejected","symbol":"XP","reason":"spread_too_wide","price":17.46,"spread":0.12}
+{"ts":"2026-11-30T16:40:02.969Z","event":"entry_placed","symbol":"LAES","quantity":300,"requestedPrice":1.818,"filledPrice":1.82,"entryOrderId":"F1HOGQU2DV2JBTUNL7U51QEIT9","entryClientOrderId":"45b7eb3f1da64d12a72ea15b7efc8784","stopPrice":1.67,"stopOrderId":null,"stopClientOrderId":"1b78dcf8ae0d456e88acd5a0819bf66c","volume":143599}
+{"ts":"2026-11-30T16:49:00.654Z","event":"entry_rejected","symbol":"SMMT","reason":"price_out_of_range","price":20.22}
+{"ts":"2026-11-30T19:57:05.112Z","event":"entry_placed","symbol":"SMMT","quantity":300,"requestedPrice":19.8,"filledPrice":19.81,"entryOrderId":"ASJ61EIB0S9V4C2107FAPK83H8","entryClientOrderId":"f15c4692ac1f49b4b873adce1b3cd226","stopPrice":19.66,"stopOrderId":null,"stopClientOrderId":"30944c7456764dbeace3ccfd0fc85440","volume":25877}
+{"ts":"2026-11-30T20:00:13.418Z","event":"exit_filled","symbol":"SMMT","exitReason":"HARD_STOP","entryPrice":19.81,"exitPrice":19.67,"quantity":300,"realizedPnl":-41.999999999999105,"holdMinutes":3,"volume":58607}
+{"ts":"2026-11-30T20:20:16.958Z","event":"exit_filled","symbol":"LAES","exitReason":"EOD","entryPrice":1.82,"exitPrice":1.76,"quantity":300,"realizedPnl":-18.000000000000014,"holdMinutes":220,"volume":12541}
