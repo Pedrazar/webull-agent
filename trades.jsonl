@@ -490,3 +490,9 @@
 {"ts":"2026-12-08T18:47:03.617Z","event":"entry_rejected","symbol":"BTQ","reason":"kill_switch_active","price":2.2}
 {"ts":"2026-12-08T19:40:00.247Z","event":"entry_rejected","symbol":"RGTI","reason":"kill_switch_active","price":11.05}
 {"ts":"2026-12-08T20:20:17.601Z","event":"exit_filled","symbol":"BTQ","exitReason":"EOD","entryPrice":2.33,"exitPrice":2.12,"quantity":300,"realizedPnl":-62.999999999999986,"holdMinutes":277,"volume":38436}
+{"ts":"2026-12-09T14:32:04.182Z","event":"entry_placed","symbol":"BTQ","quantity":300,"requestedPrice":2.18,"filledPrice":2.15,"entryOrderId":"5DI6T7ABQR488JQK9RQHJ0P1DB","entryClientOrderId":"1a14dd75be01416983041e22faa87124","stopPrice":2,"stopOrderId":null,"stopClientOrderId":"2b85d29c8ffd4e0a9d1987d0b34439cd","volume":9735}
+{"ts":"2026-12-09T14:33:00.211Z","event":"entry_rejected","symbol":"RGTI","reason":"symbol_on_cooldown","price":11.3,"cooldownReason":"3 consecutive losses: -$48.00, -$48.00, -$45.00 (last 2026-12-08T15:59:14.698Z)"}
+{"ts":"2026-12-09T16:41:00.684Z","event":"entry_rejected","symbol":"LAES","reason":"symbol_on_cooldown","price":2.822,"cooldownReason":"3 consecutive losses: -$45.00, -$16.50, -$42.00 (last 2026-12-08T15:59:14.486Z)"}
+{"ts":"2026-12-09T17:25:01.171Z","event":"entry_rejected","symbol":"LAES","reason":"symbol_on_cooldown","price":2.865,"cooldownReason":"3 consecutive losses: -$45.00, -$16.50, -$42.00 (last 2026-12-08T15:59:14.486Z)"}
+{"ts":"2026-12-09T19:38:01.451Z","event":"entry_rejected","symbol":"LAES","reason":"supervisor_paused","price":2.89,"detail":"Paper account hit the combined daily limit"}
+{"ts":"2026-12-09T20:20:23.396Z","event":"exit_filled","symbol":"BTQ","exitReason":"EOD","entryPrice":2.15,"exitPrice":2.15,"quantity":300,"realizedPnl":0,"holdMinutes":348,"volume":1300}
