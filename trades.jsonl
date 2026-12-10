@@ -496,3 +496,6 @@
 {"ts":"2026-12-09T17:25:01.171Z","event":"entry_rejected","symbol":"LAES","reason":"symbol_on_cooldown","price":2.865,"cooldownReason":"3 consecutive losses: -$45.00, -$16.50, -$42.00 (last 2026-12-08T15:59:14.486Z)"}
 {"ts":"2026-12-09T19:38:01.451Z","event":"entry_rejected","symbol":"LAES","reason":"supervisor_paused","price":2.89,"detail":"Paper account hit the combined daily limit"}
 {"ts":"2026-12-09T20:20:23.396Z","event":"exit_filled","symbol":"BTQ","exitReason":"EOD","entryPrice":2.15,"exitPrice":2.15,"quantity":300,"realizedPnl":0,"holdMinutes":348,"volume":1300}
+{"ts":"2026-12-10T14:41:00.357Z","event":"entry_rejected","symbol":"RGTI","reason":"symbol_on_cooldown","price":11.35,"cooldownReason":"3 consecutive losses: -$48.00, -$48.00, -$45.00 (last 2026-12-08T15:59:14.698Z)"}
+{"ts":"2026-12-10T16:41:02.333Z","event":"entry_placed","symbol":"VNDA","quantity":300,"requestedPrice":5.69,"filledPrice":5.69,"entryOrderId":"APG48FNN4S14B2QCULR6TO0KDA","entryClientOrderId":"cb36082dc510401fbc7c1848c4a7e4be","stopPrice":5.54,"stopOrderId":null,"stopClientOrderId":"080e5d98466046c7a93552ad0bb8ad4f","volume":10424}
+{"ts":"2026-12-10T19:58:16.264Z","event":"exit_filled","symbol":"VNDA","exitReason":"HARD_STOP","entryPrice":5.69,"exitPrice":5.55,"quantity":300,"realizedPnl":-42.00000000000017,"holdMinutes":197,"volume":24844}
