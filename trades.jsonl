@@ -504,3 +504,6 @@
 {"ts":"2026-12-11T15:36:02.566Z","event":"entry_placed","symbol":"SFIX","quantity":300,"requestedPrice":3.17,"filledPrice":3.18,"entryOrderId":"SEG6MMMPGTLU0G9KM8MAUF7I28","entryClientOrderId":"2b4c5b8787d147eba68946cc5b777535","stopPrice":3.03,"stopOrderId":null,"stopClientOrderId":"ef62262fbf024f20a22d4054af834777","volume":31216}
 {"ts":"2026-12-11T20:20:51.803Z","event":"exit_filled","symbol":"SFIX","exitReason":"EOD","entryPrice":3.18,"exitPrice":3.35,"quantity":300,"realizedPnl":50.99999999999998,"holdMinutes":116,"volume":16389}
 {"ts":"2026-12-11T20:20:57.325Z","event":"exit_filled","symbol":"VNDA","exitReason":"EOD","entryPrice":5.65,"exitPrice":5.65,"quantity":300,"realizedPnl":0,"holdMinutes":116,"volume":3600}
+{"ts":"2026-12-14T14:30:14.127Z","event":"missed_entry","symbol":"OBX","barTime":"2026-12-11T20:51:00.000+0000","price":16.17,"volume":48553}
+{"ts":"2026-12-14T14:40:08.868Z","event":"entry_rejected","symbol":"OBX","reason":"spread_too_wide","price":16.3,"spread":0.09}
+{"ts":"2026-12-14T19:18:20.154Z","event":"entry_rejected","symbol":"OBX","reason":"spread_too_wide","price":16.38,"spread":0.14}
