@@ -510,3 +510,7 @@
 {"ts":"2026-12-15T14:50:26.569Z","event":"entry_rejected","symbol":"OBX","reason":"spread_too_wide","price":17.1,"spread":0.41}
 {"ts":"2026-12-15T17:38:15.425Z","event":"entry_rejected","symbol":"OBX","reason":"spread_too_wide","price":16.85,"spread":0.14}
 {"ts":"2026-12-16T14:42:03.187Z","event":"entry_rejected","symbol":"OBX","reason":"spread_too_wide","price":17.3,"spread":0.36}
+{"ts":"2026-12-17T14:44:19.079Z","event":"entry_rejected","symbol":"OBX","reason":"spread_too_wide","price":16.69,"spread":0.57}
+{"ts":"2026-12-17T16:47:20.921Z","event":"entry_rejected","symbol":"OBX","reason":"spread_too_wide","price":17.42,"spread":0.27}
+{"ts":"2026-12-17T18:47:17.935Z","event":"entry_rejected","symbol":"OBX","reason":"spread_too_wide","price":17.8,"spread":0.07}
+{"ts":"2026-12-17T20:18:33.252Z","event":"entry_rejected","symbol":"OBX","reason":"spread_too_wide","price":17.99,"spread":0.12}
